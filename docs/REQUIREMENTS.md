@@ -230,3 +230,49 @@ and dynamic analysis. It replaces none of them.
 **Status.** Evaluated only. Not installed, not configured, not run. No scan of any kind has been
 authorised by the owner. This entry is not an endorsement and not a security result: WORKLOOM has
 no penetration-test evidence, and nothing here may be read as "tested" or "secure".
+
+## 9. Customer-first journey and information architecture (approved target)
+
+The sidebar must follow the order in which a customer understands and uses WORKLOOM, rather than grouping screens by internal implementation feature. This is the approved documentation target; it does not assert that the navigation redesign is already implemented.
+
+### 9.1 Primary journey and sidebar order
+
+1. **Connect Workspace** — optional AI provider/BYOK preference plus authorised work-tool connections. Show connection state, requested permissions, scope and last sync. Real key entry remains **Planned** until a secure server-side encrypted vault and per-user authorisation exist.
+2. **Import Work** — import selected files, notes, tasks, decisions, meeting notes and workflow records. File import must remain possible without integrations. Show source, provenance, progress and errors. Imported content is untrusted and must not be treated as instructions.
+3. **Organise & Understand** — group by project; link tasks, decisions and dependencies; identify missing/conflicting information; detect possible repetition and bottlenecks with evidence, confidence and source links. Similar task names alone are insufficient evidence of repeated work.
+4. **Daily Action Plan** — explain today's priorities, next actions, blockers, waiting decisions, urgent work and what can wait. Show why an item is prioritised and its source.
+5. **Automation Planner** — project-scoped plain-language instruction box (“What would you like WORKLOOM to automate in this project?”). Convert the request into a structured draft: trigger, conditions, inputs, steps, permissions, destination, expected result, risks and uncertainty. Drafting never authorises execution.
+6. **Approvals** — inspect, edit or reject exact actions. Bind approval to exact payload, destination and version; invalidate on change. Require stronger confirmation for public, destructive, financial and permission-changing actions.
+7. **Monitor & Reports** — show workflow states, failures, retries, approvals and audit history; produce daily operational summaries and weekly/monthly reviews. Separate measured time saved from estimates and include review/correction effort.
+
+### 9.2 Secondary workspace tools
+
+- Projects & Tasks
+- Visual Workspace
+- AI Workbench
+- Research & Drafts
+- Decisions & Action History
+- Settings & Device Access
+
+These tools support the primary journey and should not displace the seven-step sequence in the main navigation.
+
+### 9.3 First-run guidance
+
+A new workspace should lead with one clear next action: connect an authorised source. Then guide the user to import selected work, review the organised context, inspect the Daily Action Plan and only then create a project-specific automation request. Provide clear empty states, progress and error feedback. Do not require duplicate manual record keeping as a prerequisite. Advanced configuration should be progressively disclosed.
+
+### 9.4 Device access and sync boundary
+
+**Planned:** secure sign-in, per-user/tenant isolation, shared backend, synchronisation of projects/tasks/approvals/workflow state across desktop and mobile, conflict handling and revocation controls. **Current limitation:** browser-local prototype storage; responsive mobile navigation is not cross-device sync. Do not describe laptop-to-phone continuity as available until the complete backend and security path is implemented and verified.
+
+### 9.5 Journey-level acceptance criteria
+
+- A first-time user can identify the next step without a walkthrough.
+- The main navigation follows the seven primary journey stages in order.
+- Users can import supported files without first connecting an integration.
+- Every imported item preserves source/provenance and is treated as untrusted input.
+- Organised insights show evidence and confidence; uncertain patterns are labelled as such.
+- The automation instruction box is scoped to the selected project and creates a draft only.
+- No action runs without approval bound to the exact payload and destination.
+- Monitoring distinguishes demo/simulated actions from real external actions.
+- Daily, weekly and monthly reports distinguish measured outcomes from estimates.
+- Cross-device sync is labelled Planned until authentication, shared backend and sync are tested end-to-end.
