@@ -11,6 +11,10 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 import { VitePWA } from "vite-plugin-pwa";
 
 export default defineConfig({
+  // AppJet hosting runs the built Node server (see the `start` script in package.json).
+  // Nitro's node-server preset emits `.output/server/index.mjs`, which listens on
+  // process.env.PORT (or NITRO_PORT) and binds to NITRO_HOST/HOST.
+  nitro: { preset: "node-server" },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
