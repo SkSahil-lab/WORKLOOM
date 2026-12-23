@@ -147,7 +147,7 @@ Some screens demonstrate product flows with local or demo data. A visible screen
 | Horizontal overflow | No overflow in the final successful checks |
 | Full prototype walkthrough | Reported passed for the tested first-run, guide, preview, approval and builder flows |
 | Publishing | Not published |
-| GitHub source upload | Not performed as part of this README update |
+| GitHub source upload | 167 source, configuration, test and documentation files committed; 34 binary font/image assets are not included in this transfer |
 
 **Known verification qualifications**
 
