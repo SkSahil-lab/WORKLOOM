@@ -1,0 +1,33 @@
+{
+  "name": "WORKLOOM",
+  "short_name": "WORKLOOM",
+  "description": "Work intelligence and daily automation. A private demo: link sources, find repetitive work, prepare workflows and approve every action.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#17243a",
+  "theme_color": "#17243a",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Add a task", "short_name": "Add task", "url": "/tasks" },
+    { "name": "Automation Studio", "short_name": "Studio", "url": "/studio" },
+    { "name": "Approval Centre", "short_name": "Approvals", "url": "/approvals" }
+  ],
+  "share_target": {
+    "action": "/tasks",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": { "title": "title", "text": "add", "url": "url" }
+  }
+}
