@@ -223,3 +223,49 @@ The order below reflects the product's current direction; it is not a claim that
 ## Project status in one sentence
 
 **WORKLOOM has a working, privately hosted prototype with its approved visual redesign and passing reported build/tests; the next major step is to validate it against real authorised workflows, then build the secure integrations and execution foundation needed for dependable daily automation.**
+
+
+## First-time user journey and navigation
+
+The intended navigation is organised around the customer's problem-solving journey—not around internal feature names. A first-time user should be able to see what to do first, what WORKLOOM will do with their information, and where they can safely configure automation.
+
+### The customer journey
+
+1. **Connect Workspace** — choose the AI provider (optional BYOK) and connect the work tools the user authorises. Each source must show whether it is disconnected, demo-only or genuinely connected, what permissions it requests and when it last synced. Do not collect real provider keys until secure server-side storage and per-user authorisation exist.
+2. **Import Work** — bring in selected project files, notes, tasks, decisions, meeting notes and existing workflow information. Users must be able to start with supported file imports even if no integration is connected. Show import progress, source and provenance; imported content is untrusted.
+3. **Organise & Understand** — group information by project, link tasks, decisions and dependencies, identify missing or conflicting context, and surface possible repeated work or bottlenecks with evidence and confidence. Similar titles alone are not proof of a repeated workflow.
+4. **Daily Action Plan** — summarise what needs attention today, what to focus on first, blocked or waiting work, urgent deadlines and what can wait. Explain why each item is prioritised and link back to its source.
+5. **Automation Planner** — provide a plain-language instruction box scoped to a selected project: “What would you like WORKLOOM to automate in this project?” Turn the request into a proposed workflow with trigger, conditions, inputs, steps, destination, permissions, expected result and uncertainty. Preparing a workflow is not permission to run it.
+6. **Approvals** — let the user inspect, edit or reject the exact proposed action. Approval is bound to the exact payload, destination and version; any material change invalidates it. Public, destructive, financial, permission-changing and other consequential actions require stronger confirmation.
+7. **Monitor & Reports** — show waiting, running, completed, failed and paused workflows; provide an audit trail and daily operational summaries, then weekly/monthly reviews of completed work, outcomes, review effort, measured time saved and future opportunities. Estimated savings must remain separate from measured savings.
+
+### Target sidebar order
+
+**Your work journey**
+
+1. Connect Workspace
+2. Import Work
+3. Organise & Understand
+4. Daily Action Plan
+5. Automation Planner
+6. Approvals
+7. Monitor & Reports
+
+**Workspace tools**
+
+- Projects & Tasks
+- Visual Workspace
+- AI Workbench
+- Research & Drafts
+- Decisions & Action History
+- Settings & Device Access
+
+These labels and ordering are the approved documentation target. They describe the intended customer journey; they must not be read as proof that the corresponding navigation redesign or every underlying capability is already implemented.
+
+### Laptop and mobile access
+
+The experience should be usable on both desktop and mobile, with the same projects, tasks, approvals and workflow status after secure sign-in and shared-backend sync are implemented. The current prototype is browser-local and does **not** provide verified cross-device synchronisation. Do not promise that a user can start on a laptop and continue on a phone until authentication, tenant isolation, shared storage, sync conflict handling and security controls are built and tested.
+
+### First-run experience
+
+A new user should be guided through Connect Workspace, then Import Work, then a first Organise & Understand review, then the Daily Action Plan. The Automation Planner should offer a project-specific instruction box only after the user has enough context to describe the desired result. Keep the initial screens spacious and plain-language, show one clear next step, and progressively reveal advanced settings. Users should not have to manually maintain duplicate project records just to get started.
