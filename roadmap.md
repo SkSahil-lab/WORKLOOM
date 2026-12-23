@@ -30,3 +30,15 @@
 
 - Evaluated 2026-12-23, not adopted (docs/REQUIREMENTS.md 8.1): AWS Amplify as a possible host, sign-in, PostgreSQL backend and preview environments. Before adoption: cost model, architecture comparison, data-residency/security review, migration plan, owner approval
 - Evaluated 2026-12-23, not installed or run (docs/REQUIREMENTS.md 8.2): RedAmon for an authorised security assessment of WORKLOOM's own staging/demo. No scan is authorised; needs written scope and a machine that meets its requirements
+
+## Customer-journey navigation and onboarding (approved documentation target)
+
+- [ ] Reorder the main navigation around the seven-stage customer journey: Connect Workspace → Import Work → Organise & Understand → Daily Action Plan → Automation Planner → Approvals → Monitor & Reports. This is a target for the app, not a claim that the new sidebar is already implemented.
+- [ ] Add first-run guidance that explains why each step matters and presents one clear next action.
+- [ ] Ensure supported file import can be used before integrations are connected; show source, provenance, progress and errors.
+- [ ] Add/verify a project-scoped plain-language automation instruction box that creates a draft workflow only.
+- [ ] Keep secondary tools under Workspace Tools: Projects & Tasks, Visual Workspace, AI Workbench, Research & Drafts, Decisions & Action History, Settings & Device Access.
+- [ ] Build secure authentication, tenant isolation, shared backend, sync and conflict handling before claiming laptop/mobile continuity. Current browser-local storage is not cross-device sync.
+- [ ] Verify the full journey with first-time users and test desktop/mobile navigation, empty states, keyboard access and screen-reader labels.
+
+Detailed requirements and acceptance criteria: docs/REQUIREMENTS.md, section 9. Keep all integration, BYOK, approval and execution capabilities labelled according to their actual implementation state.
